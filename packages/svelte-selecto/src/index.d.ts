@@ -6,7 +6,7 @@ export type SvelteSelectoEvents = {
     [key in keyof SelectoEvents]: CustomEvent<SelectoEvents[key]>;
 }
 export default class SelectoComponent extends SvelteComponentTyped<
-    SelectoOptions,
+    Partial<SelectoOptions>,
     SvelteSelectoEvents
 > { }
 
